@@ -123,6 +123,7 @@ Libraries for writing your own agents. None of these are hosted services; your c
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for integrating LLMs into .NET, Python and Java apps.
 - [CAMEL](https://github.com/camel-ai/camel) - A multi-agent framework for studying how agents scale.
 - [Letta](https://github.com/letta-ai/letta) - A platform for stateful agents with long-term memory that learn over time.
+- [Duya](https://github.com/lava-chen/duya) - Local-first Rust agent runtime providing durable actors and capability-scoped tools for custom harnesses.
 
 ## Memory for agents
 
