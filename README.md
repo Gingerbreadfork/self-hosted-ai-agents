@@ -54,6 +54,7 @@ Telegram, Discord, WhatsApp, Slack or a web page. They remember, schedule, brows
 - [Holon](https://github.com/holon-run/holon) - A self-hosted, local-first AI assistant workbench and Rust agent runtime with persistent workspaces, event-driven wait/wake, git worktree isolation, explicit trust boundaries, Web GUI, TUI, macOS, and mobile remote clients; works with Ollama, llama.cpp, and cloud OpenAI/Anthropic/Gemini APIs.
 - [kwant](https://github.com/alexsergivan/kwant) - A self-hosted team of AI bots in one Rust binary, with spaces, @mention handoffs, scheduled routines, approvals before risky actions, and local models through Ollama.
 - [Agent Barn](https://github.com/aai-labs/agent-barn) - An open-source (Apache-2.0) control plane that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster with Helm, and records every conversation, tool call, log and cost.
+- [ProPR](https://github.com/integry/propr) - A self-hosted control plane that runs coding agents in parallel with separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
 
 ## Coding agents
 
