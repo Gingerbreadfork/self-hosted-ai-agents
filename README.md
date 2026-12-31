@@ -56,6 +56,7 @@ Telegram, Discord, WhatsApp, Slack or a web page. They remember, schedule, brows
 - [Agent Barn](https://github.com/aai-labs/agent-barn) - An open-source (Apache-2.0) control plane that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster with Helm, and records every conversation, tool call, log and cost.
 - [ProPR](https://github.com/integry/propr) - A self-hosted control plane that runs coding agents in parallel with separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
 - [swift-claw](https://github.com/ivan-magda/swift-claw) - A personal AI assistant in one pure-Swift binary. You talk to it through your own Telegram bot.
+- [Madison](https://github.com/zernio-dev/madison) - A paid media agent that runs in Docker, checks Google Ads and Meta Ads accounts on a schedule, and stages changes for you to approve, using a Zernio account to reach the ad platforms.
 
 ## Coding agents
 
