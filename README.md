@@ -127,6 +127,7 @@ Libraries for writing your own agents. None of these are hosted services; your c
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for integrating LLMs into .NET, Python and Java apps.
 - [CAMEL](https://github.com/camel-ai/camel) - A multi-agent framework for studying how agents scale.
 - [Letta](https://github.com/letta-ai/letta) - A platform for stateful agents with long-term memory that learn over time.
+- [RocketRide](https://github.com/rocketride-org/rocketride-server) - Build, test and run AI agents and MCP tools on a C++ runtime you host, with any model, including local models through Ollama, from Python, TypeScript or a CLI.
 
 ## Memory for agents
 
