@@ -106,6 +106,7 @@ Self-hosted chat UIs that go past plain chat: tool calling, agents, document sea
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - A local-first agent and document chat app for desktop or Docker.
 - [Jan](https://github.com/janhq/jan) - An open source ChatGPT alternative that runs fully offline on your computer.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop chat, document Q&A, and project agents with a local model endpoint in the source build.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Electron desktop chat workspace and embedded Node.js SQLite local server for multi-agent group rooms, direct messages, mention wakes, and MCP clients.
 
 ## Voice agents
 
